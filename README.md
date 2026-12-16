@@ -2,10 +2,9 @@
 
 ### AI & Data Science Engineering Student | Deep Learning · NLP · Big Data
 
-I'm a 5th-year AI & Data Science engineering student at **EPI Digital School (Université de Sousse)**, also following advanced coursework in Big Data, distributed systems and machine learning at **ISIMa (Mahdia)**, Tunisia.
+I'm a Master's student in Data Science at the Higher Institute of Computer Science of Mahdia (ISIMa), Tunisia.
 
-I build end-to-end AI projects, from data preparation and model training to a working demo anyone can try online. I started in full-stack web development, which helps me ship models as real, usable applications.
-
+I build end-to-end AI projects, from data preparation and model training to deploying functional demos. With a background in software engineering and full-stack development, I combine AI expertise with practical development skills to turn ideas into real-world applications.
 ---
 
 ## 🚀 Technical Skills
@@ -49,7 +48,7 @@ Currently seeking a **4–6 month Master's internship abroad** in **Data Science
 
 ## 📫 Contact
 
-- **Email:** REPLACE-WITH-YOUR-EMAIL
-- **LinkedIn:** [REPLACE-WITH-YOUR-LINKEDIN](https://www.linkedin.com/in/REPLACE)
+- **Email:** houdazaouali31@gmail.com
+- **LinkedIn:** [LINKEDIN](https://www.linkedin.com/in/zaouali-houda-2857b728a/)
 - **Location:** Mahdia, Tunisia
 - **GitHub:** [houdazaouali](https://github.com/houdazaouali)
